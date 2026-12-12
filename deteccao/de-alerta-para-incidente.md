@@ -22,9 +22,9 @@ Nem todo evento tem IP. Um `sudo` ou um `useradd` no `auth.log` só traz o **usu
 
 Sem esse passo, a escalada de privilégio fica solta e o incidente parece menor do que é.
 
-## Critério usado na Tocaia
+## Critério usado na Trama
 
 - vira incidente quando tem 2 ou mais táticas, ou um alerta crítico;
 - 3 ou mais táticas sobem o incidente para crítico.
 
-Implementado em: [tocaia/src/engine.js](https://github.com/KevsCosta/tocaia/blob/main/src/engine.js)
+Implementado em: [trama/src/engine.js](https://github.com/KevsCosta/trama/blob/main/src/engine.js)

@@ -23,4 +23,4 @@ O formato *combined* do Apache e do Nginx guarda IP, data, método, caminho, sta
 - **O status muda a gravidade.** Um `../../etc/passwd` que voltou 404 é tentativa; se voltou 200, o arquivo pode ter saído. Mesma regra, outra prioridade.
 - **User-agent é declarado pelo cliente.** Pegar `sqlmap` no UA é fácil, mas qualquer atacante troca. Serve como sinal extra, nunca como única prova.
 
-Implementado em: [tocaia/src/rules.js](https://github.com/KevsCosta/tocaia/blob/main/src/rules.js)
+Implementado em: [trama/src/rules.js](https://github.com/KevsCosta/trama/blob/main/src/rules.js)

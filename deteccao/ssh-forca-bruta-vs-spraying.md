@@ -12,8 +12,8 @@ Os dois aparecem no `auth.log` como uma enxurrada de `Failed password`, mas o fo
 
 Contar falhas por IP numa janela de tempo não basta: as duas técnicas disparam igual. O que separa é olhar por **usuário**:
 
-- força bruta: um mesmo usuário com muitas falhas vindas do mesmo IP (na Tocaia: 10 ou mais em 5 minutos);
-- spraying: muitos usuários **distintos** vindos do mesmo IP (na Tocaia: 6 ou mais em 10 minutos).
+- força bruta: um mesmo usuário com muitas falhas vindas do mesmo IP (na Trama: 10 ou mais em 5 minutos);
+- spraying: muitos usuários **distintos** vindos do mesmo IP (na Trama: 6 ou mais em 10 minutos).
 
 Sem essa separação, um spraying também acende o alerta de força bruta e o analista recebe dois alertas para o mesmo evento.
 
@@ -34,4 +34,4 @@ Accepted password for deploy from 203.0.113.45 port 51302 ssh2
 - RHEL/Fedora: `/var/log/secure`
 - Com systemd: `journalctl -u ssh` (ou `-u sshd`)
 
-Implementado em: [tocaia/src/rules.js](https://github.com/KevsCosta/tocaia/blob/main/src/rules.js)
+Implementado em: [trama/src/rules.js](https://github.com/KevsCosta/trama/blob/main/src/rules.js)
